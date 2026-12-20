@@ -40,6 +40,22 @@
    null
   ],
   [
+   "BIZ-009",
+   389,
+   [
+    "c1",
+    "c2"
+   ],
+   117,
+   {
+    "stand": 389,
+    "tile": 259,
+    "circle": 309,
+    "frame": 489,
+    "lidbox": 669
+   }
+  ],
+  [
    "BIZ-010",
    479,
    [
@@ -1159,6 +1175,7 @@
  "pb": "https://logicalsofts.github.io/aaradhy-store/pics/",
  "pv": {
   "BIZ-001": "5r5phf",
+  "BIZ-009": "eott00",
   "BIZ-010": "qx3of0",
   "BIZ-011": "19gt7n4",
   "BIZ-012": "uzubyc",
