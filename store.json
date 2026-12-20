@@ -49,11 +49,11 @@
    ],
    117,
    {
-    "stand": 389,
-    "tile": 259,
-    "circle": 309,
-    "frame": 489,
-    "lidbox": 669
+    "stand": 519,
+    "tile": 389,
+    "circle": 439,
+    "frame": 619,
+    "lidbox": 799
    },
    0
   ],
@@ -109,11 +109,11 @@
    ],
    6,
    {
-    "stand": 389,
-    "tile": 259,
-    "circle": 309,
-    "frame": 489,
-    "lidbox": 669
+    "stand": 519,
+    "tile": 389,
+    "circle": 439,
+    "frame": 619,
+    "lidbox": 799
    },
    0
   ],
@@ -1332,12 +1332,12 @@
  "pb": "https://logicalsofts.github.io/aaradhy-store/pics/",
  "pv": {
   "BIZ-001": "5r5phf",
-  "BIZ-009": "eott00",
+  "BIZ-009": "6s3dhe",
   "BIZ-010": "qx3of0",
   "BIZ-011": "19gt7n4",
   "BIZ-012": "uzubyc",
   "BIZ-013": "1hh4c6h",
-  "BIZ-015": "9tx5vi",
+  "BIZ-015": "z1k5oc",
   "BIZ-016": "mzf180",
   "BIZ-017": "7cal2r",
   "BIZ-018": "1bfdgac",
