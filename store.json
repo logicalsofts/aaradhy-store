@@ -1,5 +1,10 @@
 {
  "v": 1,
+ "off": {
+  "p": 20,
+  "n": 100,
+  "left": 100
+ },
  "pre": "SHIV",
  "shop": "Aaradhy Bateswara",
  "wa": "919896123488",
@@ -1400,7 +1405,7 @@
   "GRL-029": "6p0lbf",
   "GRL-030": "1secyhd",
   "GRL-031": "chatvb",
-  "GRL-032": "1dxu8uc",
+  "GRL-032": "3ssaf3",
   "GRL-035": "1vmxpqc",
   "HOM-018": "17vpm22",
   "HOM-019": "12u2l9c",
