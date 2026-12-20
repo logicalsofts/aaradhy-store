@@ -49,11 +49,13 @@
    ],
    117,
    {
-    "stand": 519,
-    "tile": 389,
-    "circle": 439,
-    "frame": 619,
-    "lidbox": 799
+    "tile": 239,
+    "tile+s": 389,
+    "circle": 289,
+    "circle+s": 479,
+    "frame": 469,
+    "frame+s": 649,
+    "lidbox": 649
    },
    0
   ],
@@ -109,11 +111,13 @@
    ],
    6,
    {
-    "stand": 519,
-    "tile": 389,
-    "circle": 439,
-    "frame": 619,
-    "lidbox": 799
+    "tile": 239,
+    "tile+s": 389,
+    "circle": 289,
+    "circle+s": 479,
+    "frame": 469,
+    "frame+s": 649,
+    "lidbox": 649
    },
    0
   ],
