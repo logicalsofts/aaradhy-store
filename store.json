@@ -76,7 +76,7 @@
  "it": [
   [
    "BIZ-001",
-   1249,
+   1269,
    [
     "c1",
     "c2"
@@ -94,19 +94,19 @@
    ],
    117,
    {
-    "tile": 409,
+    "tile": 339,
     "tile+s": 559,
-    "circle": 459,
-    "circle+s": 649,
-    "frame": 639,
-    "frame+s": 819,
-    "lidbox": 819
+    "circle": 409,
+    "circle+s": 709,
+    "frame": 699,
+    "frame+s": 979,
+    "lidbox": 969
    },
    0
   ],
   [
    "BIZ-010",
-   679,
+   669,
    [
     "c1"
    ],
@@ -116,7 +116,7 @@
   ],
   [
    "BIZ-011",
-   3439,
+   3449,
    [
     "c1",
     "c2"
@@ -156,13 +156,13 @@
    ],
    6,
    {
-    "tile": 409,
+    "tile": 339,
     "tile+s": 559,
-    "circle": 459,
-    "circle+s": 649,
-    "frame": 639,
-    "frame+s": 819,
-    "lidbox": 819
+    "circle": 409,
+    "circle+s": 709,
+    "frame": 699,
+    "frame+s": 979,
+    "lidbox": 969
    },
    0
   ],
@@ -203,7 +203,7 @@
   ],
   [
    "BIZ-019",
-   589,
+   539,
    [
     "c1",
     "c2"
@@ -422,9 +422,10 @@
   ],
   [
    "KID-010",
-   859,
+   899,
    [
-    "c1"
+    "c1",
+    "c2"
    ],
    19,
    0,
@@ -478,7 +479,7 @@
   ],
   [
    "KID-015",
-   2219,
+   2249,
    [
     "c1",
     "c2"
@@ -489,7 +490,7 @@
   ],
   [
    "KID-016",
-   1019,
+   1029,
    [
     "c1",
     "c2"
@@ -500,7 +501,7 @@
   ],
   [
    "KID-017",
-   879,
+   889,
    [
     "c1",
     "c2"
@@ -728,7 +729,7 @@
   ],
   [
    "GRL-004",
-   639,
+   969,
    [
     "c1",
     "c2"
@@ -783,7 +784,7 @@
   ],
   [
    "GRL-009",
-   879,
+   889,
    [
     "c1",
     "c2"
@@ -794,7 +795,7 @@
   ],
   [
    "GRL-010",
-   1569,
+   1799,
    [
     "c1",
     "c2",
@@ -968,7 +969,7 @@
   ],
   [
    "GRL-026",
-   1259,
+   1249,
    [
     "c1"
    ],
@@ -1098,9 +1099,10 @@
   ],
   [
    "HOM-019",
-   1349,
+   1449,
    [
-    "c1"
+    "c1",
+    "c2"
    ],
    70,
    0,
@@ -1108,9 +1110,10 @@
   ],
   [
    "HOM-020",
-   1359,
+   1399,
    [
-    "c1"
+    "c1",
+    "c2"
    ],
    71,
    0,
@@ -1118,7 +1121,7 @@
   ],
   [
    "HOM-022",
-   1289,
+   1939,
    [
     "c1",
     "c2"
@@ -1129,7 +1132,7 @@
   ],
   [
    "HOM-025",
-   1229,
+   1219,
    [
     "c1"
    ],
@@ -1264,7 +1267,7 @@
   ],
   [
    "GFT-010",
-   269,
+   279,
    [
     "c1",
     "c2"
@@ -1394,7 +1397,7 @@
   ],
   [
    "GFT-025",
-   329,
+   339,
    [
     "c1",
     "c2"
@@ -1416,7 +1419,7 @@
   ],
   [
    "GFT-027",
-   239,
+   319,
    [
     "c1",
     "c2"
@@ -1427,7 +1430,7 @@
   ],
   [
    "GFT-028",
-   239,
+   329,
    [
     "c1",
     "c2"
@@ -1465,7 +1468,7 @@
   ],
   [
    "NFC-001",
-   1339,
+   1369,
    [
     "c1",
     "c2"
@@ -1476,7 +1479,7 @@
   ],
   [
    "NFC-002",
-   1339,
+   1369,
    [
     "c1",
     "c2"
@@ -1532,7 +1535,7 @@
   ],
   [
    "NFC-007",
-   1339,
+   1369,
    [
     "c1",
     "c2"
@@ -1589,10 +1592,11 @@
   ],
   [
    "WED-004",
-   899,
+   559,
    [
     "c1",
-    "c2"
+    "c2",
+    "c3"
    ],
    98,
    0,
@@ -1717,7 +1721,7 @@
   ],
   [
    "LGT-023",
-   2879,
+   2869,
    [
     "c3",
     "c1"
@@ -1956,150 +1960,150 @@
  ],
  "pb": "https://logicalsofts.github.io/aaradhy-store/pics/",
  "pv": {
-  "BIZ-001": "1r6m5uu",
-  "BIZ-009": "jvftgz",
-  "BIZ-010": "ub37fr",
-  "BIZ-011": "e43cod",
-  "BIZ-012": "1oz6oor",
-  "BIZ-013": "12y1axa",
-  "BIZ-015": "1mjrirh",
-  "BIZ-016": "1lfltqz",
-  "BIZ-017": "3hr6fe",
-  "BIZ-018": "16i1rr9",
-  "BIZ-019": "1qjnm3c",
-  "BIZ-020": "l9cp4c",
-  "BIZ-021": "pxy1pp",
-  "BIZ-022": "3m9ncp",
-  "KID-001": "6s1n2r",
-  "KID-002": "68ry9x",
-  "KID-003": "u75t30",
-  "KID-004": "19bm9z0",
-  "KID-005": "neuoef",
-  "KID-006": "1ow9dw7",
-  "KID-007": "1w7dzxh",
-  "KID-008": "11bi0wo",
-  "KID-009": "s906gw",
-  "KID-010": "1wx7d6e",
-  "KID-011": "7190wr",
-  "KID-012": "s4r0sf",
-  "KID-013": "ct7mja",
-  "KID-014": "1wlljyl",
-  "KID-015": "en0urb",
-  "KID-016": "1xhv91j",
-  "KID-017": "1gwwguw",
-  "KID-019": "1dk2e38",
-  "KID-020": "mh7rl9",
-  "KID-021": "dbbubb",
-  "KID-022": "orc61q",
-  "KID-023": "1h4j8l",
-  "KID-024": "14map46",
-  "KID-025": "gxo3bi",
-  "KID-026": "1mkwoi8",
-  "KID-027": "10s3u8i",
-  "KID-028": "yrl4xo",
-  "KID-029": "1rcqjr8",
-  "GRL-001": "1p2o5h5",
-  "GRL-002": "1nivehd",
-  "GRL-003": "vbbdt5",
-  "GRL-004": "1bwqvbz",
-  "GRL-005": "i2cw5x",
-  "GRL-006": "1cdj8ze",
-  "GRL-007": "1nb9bbx",
-  "GRL-008": "av3ffu",
-  "GRL-009": "gpe7d4",
-  "GRL-010": "1cl31ig",
-  "GRL-011": "i2dpf9",
-  "GRL-012": "1n8kvhv",
-  "GRL-013": "h12vaf",
-  "GRL-014": "t1qlrx",
-  "GRL-015": "vqikcr",
-  "GRL-016": "5fueqo",
-  "GRL-017": "1kq8274",
-  "GRL-018": "f3ffve",
-  "GRL-019": "t2y6w4",
-  "GRL-020": "1eg9qj3",
-  "GRL-022": "19wt50v",
-  "GRL-023": "1ppotok",
-  "GRL-024": "1s1ig4x",
-  "GRL-025": "ncj17s",
-  "GRL-026": "e0ezw7",
-  "GRL-027": "13up7oi",
-  "GRL-028": "1yv4uv8",
-  "GRL-029": "8mnouk",
-  "GRL-030": "jznl30",
-  "GRL-031": "rs3hc1",
-  "GRL-032": "5cpijc",
-  "GRL-035": "15avljh",
-  "GRL-036": "gzlop2",
-  "HOM-018": "sbzlp7",
-  "HOM-019": "9l0yss",
-  "HOM-020": "1hz1sns",
-  "HOM-022": "v9as4k",
-  "HOM-025": "jybpm1",
-  "GFT-003": "cs5y8w",
-  "GFT-004": "ls0m0x",
-  "GFT-005": "1aff34z",
-  "GFT-009": "1ng5ixs",
-  "GFT-010": "dja765",
-  "GFT-012": "1o3ytnc",
-  "GFT-013": "xsbw12",
-  "GFT-014": "h80k0f",
-  "GFT-015": "1gndp5a",
-  "GFT-016": "1kehej6",
-  "GFT-017": "p1zu05",
-  "GFT-018": "1bgrrou",
-  "GFT-019": "t1rqa6",
-  "GFT-020": "17l6k0t",
-  "GFT-023": "colbao",
-  "GFT-024": "1wy3yrc",
-  "GFT-025": "1uhc941",
-  "GFT-026": "u7w96i",
-  "GFT-027": "1bsjcy5",
-  "GFT-028": "1ydu74i",
-  "GFT-029": "ux09qr",
-  "NFC-001": "vaah9v",
-  "NFC-002": "1f8to5p",
-  "NFC-003": "mvu9nq",
-  "NFC-004": "1big5sg",
-  "NFC-005": "13jaerj",
-  "NFC-006": "1rcu93f",
-  "NFC-007": "q1do0",
-  "NFC-008": "1mbl6tf",
-  "WED-001": "1lujfvh",
-  "WED-002": "1b5f56g",
-  "WED-003": "ks3swu",
-  "WED-004": "1ig4px2",
-  "WED-005": "1kpzg91",
-  "WED-006": "32r06r",
-  "WED-007": "1307jha",
-  "WED-008": "bl45i6",
-  "WED-009": "1vrprdg",
-  "WED-010": "xocft6",
-  "WED-011": "16pep8s",
-  "WED-012": "wgabur",
-  "LGT-001": "1xq6458",
-  "LGT-004": "1deoe75",
-  "LGT-020": "17nxcm2",
-  "LGT-023": "1me9s91",
-  "LGT-024": "1b9ynoh",
-  "LGT-025": "h13kii",
-  "LGT-026": "gx8r7v",
-  "LGT-029": "dgm289",
-  "LGT-030": "jfvhs",
-  "LGT-031": "1dc6the",
-  "LGT-032": "l1safr",
-  "LGT-033": "1wb94ei",
-  "LGT-034": "1xjijx7",
-  "LGT-035": "ce7ngb",
-  "LGT-037": "1gtkqfs",
-  "WRK-001": "hp2qfv",
-  "WRK-002": "y7zs26",
-  "WRK-003": "zuywtf",
-  "WRK-004": "amq5y8",
-  "WRK-005": "xwkj0w",
-  "WRK-006": "12itt27",
-  "WRK-007": "14upk6z",
-  "WRK-008": "ta7alg",
-  "WRK-009": "1tnpqdm"
+  "BIZ-001": "1vfgps1",
+  "BIZ-009": "i6ysmi",
+  "BIZ-010": "1szk2go",
+  "BIZ-011": "se4x4",
+  "BIZ-012": "1ykr60s",
+  "BIZ-013": "195r6jj",
+  "BIZ-015": "mw0vas",
+  "BIZ-016": "13becug",
+  "BIZ-017": "uvmdpl",
+  "BIZ-018": "85pspg",
+  "BIZ-019": "1skl1d9",
+  "BIZ-020": "sh9shj",
+  "BIZ-021": "8127na",
+  "BIZ-022": "41qxg2",
+  "KID-001": "18q94ea",
+  "KID-002": "xwb5n4",
+  "KID-003": "l4lgav",
+  "KID-004": "1a80r2v",
+  "KID-005": "t001g",
+  "KID-006": "dltsbg",
+  "KID-007": "1y5wouy",
+  "KID-008": "97svyt",
+  "KID-009": "z5p82h",
+  "KID-010": "1km2g6t",
+  "KID-011": "4df0xu",
+  "KID-012": "g13j28",
+  "KID-013": "1e52csb",
+  "KID-014": "1kxv5ha",
+  "KID-015": "155q1qu",
+  "KID-016": "1unvxvc",
+  "KID-017": "1y4cvof",
+  "KID-019": "1820an3",
+  "KID-020": "15oj7ua",
+  "KID-021": "h39i84",
+  "KID-022": "162lwmb",
+  "KID-023": "iga9nk",
+  "KID-024": "1oy1o2f",
+  "KID-025": "16lwtsb",
+  "KID-026": "y92445",
+  "KID-027": "1sz4jvv",
+  "KID-028": "x82efh",
+  "KID-029": "1brqhsr",
+  "GRL-001": "1sbizb0",
+  "GRL-002": "3w60yq",
+  "GRL-003": "bmkeji",
+  "GRL-004": "1spzgmc",
+  "GRL-005": "18a247s",
+  "GRL-006": "eibgpn",
+  "GRL-007": "1ez726",
+  "GRL-008": "sz7bg3",
+  "GRL-009": "1tsu2zd",
+  "GRL-010": "1xg9twj",
+  "GRL-011": "5q3awr",
+  "GRL-012": "10mltqa",
+  "GRL-013": "1mj8dja",
+  "GRL-014": "1xsftkg",
+  "GRL-015": "1mypu1q",
+  "GRL-016": "8stqgp",
+  "GRL-017": "jwdny7",
+  "GRL-018": "8b4q11",
+  "GRL-019": "1rziiyd",
+  "GRL-020": "13ac79a",
+  "GRL-022": "1b43f9s",
+  "GRL-023": "dhlj6b",
+  "GRL-024": "vkwaiq",
+  "GRL-025": "7dwdwb",
+  "GRL-026": "14xq1ji",
+  "GRL-027": "1b8yevd",
+  "GRL-028": "16n0h10",
+  "GRL-029": "v07mjp",
+  "GRL-030": "1bwsp1f",
+  "GRL-031": "1ae8nn8",
+  "GRL-032": "1fcfuo5",
+  "GRL-035": "1sfj1iw",
+  "GRL-036": "10vca1h",
+  "HOM-018": "1el59oq",
+  "HOM-019": "yynk0r",
+  "HOM-020": "1bap2id",
+  "HOM-022": "ak6chb",
+  "HOM-025": "159llms",
+  "GFT-003": "6vejl",
+  "GFT-004": "1ecceuc",
+  "GFT-005": "12x18bq",
+  "GFT-009": "m1pntn",
+  "GFT-010": "yz6kwv",
+  "GFT-012": "1ccs281",
+  "GFT-013": "w202fv",
+  "GFT-014": "1hul9t8",
+  "GFT-015": "1o6zw47",
+  "GFT-016": "1ypr2yd",
+  "GFT-017": "1xuy8o4",
+  "GFT-018": "kppj7x",
+  "GFT-019": "1lgw0ej",
+  "GFT-020": "ksg5a0",
+  "GFT-023": "a2d83f",
+  "GFT-024": "i0g5yj",
+  "GFT-025": "1l5x0t0",
+  "GFT-026": "fudd55",
+  "GFT-027": "15zznbo",
+  "GFT-028": "1dzrutr",
+  "GFT-029": "t1rvyy",
+  "NFC-001": "1ms3jqy",
+  "NFC-002": "8ix9nq",
+  "NFC-003": "u2qk43",
+  "NFC-004": "13e9n6f",
+  "NFC-005": "5b1naw",
+  "NFC-006": "1694e3q",
+  "NFC-007": "1y7r86f",
+  "NFC-008": "wi1z66",
+  "WED-001": "1yzqqfe",
+  "WED-002": "1cskh1j",
+  "WED-003": "17ad9zl",
+  "WED-004": "14mgk0y",
+  "WED-005": "s7bjzg",
+  "WED-006": "1wcnz3a",
+  "WED-007": "4y1o3v",
+  "WED-008": "tm3q03",
+  "WED-009": "1a61a3",
+  "WED-010": "1jbwd7n",
+  "WED-011": "mu3zrt",
+  "WED-012": "19r4upm",
+  "LGT-001": "lm9r6n",
+  "LGT-004": "1kfcnw4",
+  "LGT-020": "9la4gz",
+  "LGT-023": "z5ygiw",
+  "LGT-024": "2tags2",
+  "LGT-025": "13g1x8l",
+  "LGT-026": "1fkt1i2",
+  "LGT-029": "1bhsooc",
+  "LGT-030": "149kjon",
+  "LGT-031": "11pgqm9",
+  "LGT-032": "y6f8x0",
+  "LGT-033": "1ewk2j7",
+  "LGT-034": "pp1mog",
+  "LGT-035": "13sgpck",
+  "LGT-037": "ic58hn",
+  "WRK-001": "icjcuc",
+  "WRK-002": "1x2xofh",
+  "WRK-003": "1ehz68k",
+  "WRK-004": "fombf9",
+  "WRK-005": "74g86x",
+  "WRK-006": "1xd3jse",
+  "WRK-007": "2cbgdg",
+  "WRK-008": "aiau7n",
+  "WRK-009": "ua655v"
  }
 }
