@@ -94,13 +94,13 @@
    ],
    117,
    {
-    "tile": 339,
+    "tile": 409,
     "tile+s": 559,
-    "circle": 409,
-    "circle+s": 709,
-    "frame": 699,
-    "frame+s": 979,
-    "lidbox": 969
+    "circle": 459,
+    "circle+s": 649,
+    "frame": 639,
+    "frame+s": 819,
+    "lidbox": 819
    },
    0
   ],
@@ -156,13 +156,13 @@
    ],
    6,
    {
-    "tile": 339,
+    "tile": 409,
     "tile+s": 559,
-    "circle": 409,
-    "circle+s": 709,
-    "frame": 699,
-    "frame+s": 979,
-    "lidbox": 969
+    "circle": 459,
+    "circle+s": 649,
+    "frame": 639,
+    "frame+s": 819,
+    "lidbox": 819
    },
    0
   ],
@@ -1118,7 +1118,7 @@
   ],
   [
    "HOM-022",
-   0,
+   1289,
    [
     "c1",
     "c2"
