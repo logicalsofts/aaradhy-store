@@ -94,13 +94,13 @@
    ],
    117,
    {
-    "tile": 339,
+    "tile": 439,
     "tile+s": 559,
-    "circle": 409,
-    "circle+s": 709,
-    "frame": 699,
-    "frame+s": 979,
-    "lidbox": 969
+    "circle": 469,
+    "circle+s": 639,
+    "frame": 639,
+    "frame+s": 789,
+    "lidbox": 789
    },
    0
   ],
@@ -156,13 +156,13 @@
    ],
    6,
    {
-    "tile": 339,
+    "tile": 439,
     "tile+s": 559,
-    "circle": 409,
-    "circle+s": 709,
-    "frame": 699,
-    "frame+s": 979,
-    "lidbox": 969
+    "circle": 479,
+    "circle+s": 639,
+    "frame": 639,
+    "frame+s": 789,
+    "lidbox": 789
    },
    0
   ],
